@@ -83,7 +83,9 @@ html {
 #harita-img {
   object-position: 50% 20%; /* Horizontal center, vertical slightly upward */
 }
-
+#devadath-img {
+  object-position: 50% 20%; /* Horizontal center, vertical slightly upward */
+}
 .member-card {
   background: #ffffff;
   padding: 1rem;
